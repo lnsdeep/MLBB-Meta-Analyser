@@ -2,7 +2,7 @@
 
 > Official, daily-updated hero rankings, win rates, ban rates, pick rates, counter matchups, and synergies extracted directly from Moonton's Game Management System (GMS).
 
-**Last Refreshed:** 2026-12-05 10:26:58 UTC
+**Last Refreshed:** 2026-12-06 10:08:26 UTC
 - **Website:** https://lnsdeep.github.io/MLBB-Meta-Analyser/
 - **Data Source:** Official Moonton GMS API (`api.gms.moontontech.com`) & Youngjoy CDN
 - **Total Heroes Tracked:** 134 heroes
@@ -10,16 +10,16 @@
 - **Timeframes:** Past 1 day, 3 days, 7 days, 15 days, 30 days
 
 ## Current Meta Highlights (Mythical Glory+, 1-Day Sample)
-- **Masha** (Fighter/Tank | Exp Lane): Win Rate: 59.08%, Pick Rate: 0.62%, Ban Rate: 62.93%, Tier: S+
-- **Argus** (Fighter | Exp Lane): Win Rate: 57.26%, Pick Rate: 0.58%, Ban Rate: 0.80%, Tier: A
-- **Marcel** (Tank/Support | Exp Lane/Roam): Win Rate: 56.51%, Pick Rate: 0.35%, Ban Rate: 68.72%, Tier: S
-- **Diggie** (Support | Roam): Win Rate: 55.83%, Pick Rate: 0.28%, Ban Rate: 6.21%, Tier: B
-- **Khufra** (Tank | Roam): Win Rate: 55.18%, Pick Rate: 0.60%, Ban Rate: 4.82%, Tier: B
-- **Bruno** (Marksman | Gold Lane): Win Rate: 55.05%, Pick Rate: 1.10%, Ban Rate: 0.89%, Tier: B
-- **Floryn** (Support | Roam): Win Rate: 53.96%, Pick Rate: 1.23%, Ban Rate: 15.54%, Tier: A
-- **Minotaur** (Tank/Support | Roam): Win Rate: 53.68%, Pick Rate: 1.29%, Ban Rate: 10.86%, Tier: A
-- **Aulus** (Fighter | Jungle): Win Rate: 53.67%, Pick Rate: 0.55%, Ban Rate: 9.38%, Tier: B
-- **Valir** (Mage | Mid Lane): Win Rate: 53.51%, Pick Rate: 1.38%, Ban Rate: 5.56%, Tier: B
+- **Masha** (Fighter/Tank | Exp Lane): Win Rate: 58.86%, Pick Rate: 0.62%, Ban Rate: 62.53%, Tier: S+
+- **Argus** (Fighter | Exp Lane): Win Rate: 57.23%, Pick Rate: 0.58%, Ban Rate: 0.82%, Tier: A
+- **Marcel** (Tank/Support | Exp Lane/Roam): Win Rate: 56.79%, Pick Rate: 0.35%, Ban Rate: 68.37%, Tier: S
+- **Diggie** (Support | Roam): Win Rate: 55.89%, Pick Rate: 0.28%, Ban Rate: 6.26%, Tier: B
+- **Khufra** (Tank | Roam): Win Rate: 55.19%, Pick Rate: 0.59%, Ban Rate: 4.62%, Tier: B
+- **Bruno** (Marksman | Gold Lane): Win Rate: 55.06%, Pick Rate: 1.10%, Ban Rate: 0.95%, Tier: B
+- **Floryn** (Support | Roam): Win Rate: 53.94%, Pick Rate: 1.28%, Ban Rate: 15.70%, Tier: A
+- **Minotaur** (Tank/Support | Roam): Win Rate: 53.74%, Pick Rate: 1.27%, Ban Rate: 10.75%, Tier: A
+- **Aulus** (Fighter | Jungle): Win Rate: 53.58%, Pick Rate: 0.54%, Ban Rate: 8.98%, Tier: B
+- **Valir** (Mage | Mid Lane): Win Rate: 53.49%, Pick Rate: 1.37%, Ban Rate: 5.77%, Tier: B
 
 ## Available Gamer Tools
 1. **Tier List Hub**: Visual role and lane tier list (S+, S, A, B, C, D) filterable by EXP, Mid, Gold, Roam, Jungle.
