@@ -1,6 +1,6 @@
 # Mobile Legends: Bang Bang — Official Meta & Rank Analytics Report
 
-**Generated At:** `2026-12-11 17:54:46 UTC`  
+**Generated At:** `2026-12-12 16:45:07 UTC`  
 **Data Source:** Official Moonton MLBB GMS API & Youngjoy CDN  
 **Scope:** 134 Heroes | 5 Timeframes (1, 3, 7, 15, 30 days) | 6 Rank Brackets (All, Epic, Legend, Mythic, Honor, Glory+)  
 
@@ -46,16 +46,16 @@ Heroes with the highest ban rates in Mythic matches:
 ## 3. Most Popular Heroes (Highest Pick Rates Across All Ranks, 7 Days)
 |   # | Hero    | Role              | Pick Rate   | Win Rate   | Ban Rate   | Tier   |
 |-----|---------|-------------------|-------------|------------|------------|--------|
-|   1 | Hanabi  | Marksman          | 2.45%       | 53.02%     | 4.15%      | B      |
-|   2 | Lesley  | Marksman/Assassin | 2.14%       | 48.39%     | 10.97%     | B      |
-|   3 | Miya    | Marksman          | 2.08%       | 49.58%     | 3.66%      | B      |
-|   4 | Tigreal | Tank              | 2.03%       | 45.64%     | 8.58%      | C      |
-|   5 | Obsidia | Marksman          | 1.93%       | 52.85%     | 57.45%     | S      |
-|   6 | Suyou   | Assassin/Fighter  | 1.91%       | 49.07%     | 3.69%      | B      |
-|   7 | Angela  | Support           | 1.76%       | 49.69%     | 13.66%     | B      |
-|   8 | Nolan   | Assassin          | 1.75%       | 50.21%     | 37.97%     | A      |
-|   9 | Xavier  | Mage              | 1.69%       | 52.15%     | 1.86%      | B      |
-|  10 | Eudora  | Mage              | 1.68%       | 50.52%     | 37.21%     | A      |
+|   1 | Hanabi  | Marksman          | 2.44%       | 53.03%     | 4.13%      | B      |
+|   2 | Lesley  | Marksman/Assassin | 2.15%       | 48.36%     | 11.08%     | B      |
+|   3 | Miya    | Marksman          | 2.07%       | 49.57%     | 3.63%      | B      |
+|   4 | Tigreal | Tank              | 2.03%       | 45.67%     | 8.58%      | C      |
+|   5 | Obsidia | Marksman          | 1.92%       | 52.85%     | 57.58%     | S      |
+|   6 | Suyou   | Assassin/Fighter  | 1.90%       | 49.09%     | 3.79%      | B      |
+|   7 | Angela  | Support           | 1.76%       | 49.70%     | 13.62%     | B      |
+|   8 | Nolan   | Assassin          | 1.75%       | 50.19%     | 38.31%     | A      |
+|   9 | Xavier  | Mage              | 1.74%       | 52.10%     | 1.98%      | B      |
+|  10 | Eudora  | Mage              | 1.67%       | 50.56%     | 36.94%     | A      |
 
 ---
 
