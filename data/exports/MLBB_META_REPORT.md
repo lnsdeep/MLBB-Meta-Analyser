@@ -1,6 +1,6 @@
 # Mobile Legends: Bang Bang — Official Meta & Rank Analytics Report
 
-**Generated At:** `2026-12-16 13:21:09 UTC`  
+**Generated At:** `2026-12-17 08:15:53 UTC`  
 **Data Source:** Official Moonton MLBB GMS API & Youngjoy CDN  
 **Scope:** 134 Heroes | 5 Timeframes (1, 3, 7, 15, 30 days) | 6 Rank Brackets (All, Epic, Legend, Mythic, Honor, Glory+)  
 
@@ -9,53 +9,53 @@
 ## 1. Executive Summary: Mythical Glory+ Meta (Past 1 Day)
 Top performing heroes in the highest competitive rank bracket:
 
-|   # | Hero     | Roles        | Lanes           | Win Rate   | Pick Rate   | Ban Rate   | Tier   | Top Counters             | Top Synergies            |
-|-----|----------|--------------|-----------------|------------|-------------|------------|--------|--------------------------|--------------------------|
-|   1 | Masha    | Fighter/Tank | Exp Lane        | 59.54%     | 0.59%       | 57.93%     | S+     | Aamon, Lesley, Eudora    | Yve, Minsitthar, Natalia |
-|   2 | Argus    | Fighter      | Exp Lane        | 57.40%     | 0.62%       | 0.97%      | A      | Helcurt, Dyrroth, Karrie | Chip, Alice, Khaleed     |
-|   3 | Marcel   | Tank/Support | Exp Lane/Roam   | 57.02%     | 0.32%       | 66.18%     | S      | Atlas, Joy, Faramis      | Natalia, Kalea, Carmilla |
-|   4 | Diggie   | Support      | Roam            | 55.78%     | 0.27%       | 6.31%      | B      | Alice, Zhuxin, Faramis   | Baxia, Kalea, Saber      |
-|   5 | Khufra   | Tank         | Roam            | 55.56%     | 0.58%       | 5.06%      | B      | Khaleed, Wanwan, Paquito | Lolita, Floryn, Natalia  |
-|   6 | Bruno    | Marksman     | Gold Lane       | 55.21%     | 1.27%       | 1.71%      | B      | Wanwan, Joy, Ling        | Kalea, Fanny, Valentina  |
-|   7 | Floryn   | Support      | Roam            | 54.48%     | 1.28%       | 17.32%     | A      | Alice, Marcel, X.Borg    | Chip, Carmilla, Atlas    |
-|   8 | Aulus    | Fighter      | Jungle          | 54.26%     | 0.53%       | 5.81%      | B      | Chip, Gloo, Saber        | Valentina, Argus, Uranus |
-|   9 | Minotaur | Tank/Support | Roam            | 54.09%     | 1.15%       | 10.16%     | A      | Lolita, Cyclops, Khufra  | Natalia, Kalea, Carmilla |
-|  10 | Rafaela  | Support      | Roam            | 53.66%     | 0.72%       | 7.19%      | B      | Marcel, Natalia, Valir   | Atlas, Natalia, Kalea    |
-|  11 | Lolita   | Support/Tank | Roam            | 53.62%     | 0.09%       | 0.17%      | B      | Cyclops, Edith, Xavier   | Natalia, Akai, Luo Yi    |
-|  12 | Irithel  | Marksman     | Gold Lane       | 53.46%     | 0.48%       | 0.16%      | B      | Yin, Wanwan, Diggie      | Harith, Baxia, Mathilda  |
-|  13 | Valir    | Mage         | Mid Lane        | 53.31%     | 1.33%       | 6.30%      | B      | Fredrinn, Balmond, Hylos | Harley, Natalia, Hanzo   |
-|  14 | Freya    | Fighter      | Exp Lane/Jungle | 53.22%     | 1.36%       | 19.85%     | A      | Lolita, Uranus, Masha    | Zhuxin, Yve, Chip        |
-|  15 | Saber    | Assassin     | Jungle/Roam     | 53.05%     | 1.01%       | 21.65%     | A      | Natalia, Ling, Nolan     | Diggie, Floryn, Estes    |
+|   # | Hero     | Roles        | Lanes           | Win Rate   | Pick Rate   | Ban Rate   | Tier   | Top Counters                | Top Synergies               |
+|-----|----------|--------------|-----------------|------------|-------------|------------|--------|-----------------------------|-----------------------------|
+|   1 | Masha    | Fighter/Tank | Exp Lane        | 59.51%     | 0.59%       | 57.59%     | S+     | Aamon, Lesley, Eudora       | Bane, X.Borg, Cici          |
+|   2 | Argus    | Fighter      | Exp Lane        | 57.17%     | 0.62%       | 1.00%      | A      | Yve, Dyrroth, Karrie        | Terizla, Alice, Luo Yi      |
+|   3 | Marcel   | Tank/Support | Exp Lane/Roam   | 56.86%     | 0.32%       | 66.26%     | S      | Atlas, Akai, Popol and Kupa | Kalea, Natalia, Chip        |
+|   4 | Diggie   | Support      | Roam            | 55.79%     | 0.27%       | 6.27%      | B      | Alice, Obsidia, Lolita      | Baxia, Kalea, Saber         |
+|   5 | Khufra   | Tank         | Roam            | 55.53%     | 0.57%       | 5.24%      | B      | Silvanna, Alucard, Paquito  | Helcurt, Natalia, Saber     |
+|   6 | Bruno    | Marksman     | Gold Lane       | 55.35%     | 1.27%       | 1.88%      | B      | Wanwan, Masha, Fanny        | Baxia, Zhuxin, Harith       |
+|   7 | Floryn   | Support      | Roam            | 54.44%     | 1.27%       | 17.21%     | A      | Marcel, Faramis, Alice      | Chip, Atlas, Baxia          |
+|   8 | Lolita   | Support/Tank | Roam            | 54.29%     | 0.09%       | 0.18%      | B      | Cyclops, Baxia, Floryn      | Atlas, Vale, Floryn         |
+|   9 | Minotaur | Tank/Support | Roam            | 54.25%     | 1.13%       | 10.11%     | A      | Cyclops, Lolita, Khufra     | Helcurt, Natalia, Saber     |
+|  10 | Aulus    | Fighter      | Jungle          | 53.98%     | 0.51%       | 5.72%      | B      | Saber, Natalia, Masha       | Yve, Zhuxin, Chip           |
+|  11 | Rafaela  | Support      | Roam            | 53.80%     | 0.72%       | 6.97%      | B      | Hylos, Natalia, Valir       | Kalea, Atlas, Carmilla      |
+|  12 | Irithel  | Marksman     | Gold Lane       | 53.59%     | 0.47%       | 0.16%      | B      | Yve, Wanwan, Sun            | Harith, Yve, Roger          |
+|  13 | Valir    | Mage         | Mid Lane        | 53.28%     | 1.31%       | 6.37%      | B      | Fredrinn, Thamuz, Alice     | Natalia, Gatotkaca, Khaleed |
+|  14 | Freya    | Fighter      | Exp Lane/Jungle | 53.10%     | 1.34%       | 19.96%     | A      | Masha, Lolita, Ling         | Yve, Zhuxin, Granger        |
+|  15 | Saber    | Assassin     | Jungle/Roam     | 53.04%     | 1.04%       | 22.29%     | A      | Natalia, Nolan, Ling        | Diggie, Estes, Floryn       |
 
 ## 2. Most Banned Heroes (Priority Bans in Mythic)
 Heroes with the highest ban rates in Mythic matches:
 
 |   # | Hero     | Role         | Ban Rate   | Win Rate   | Pick Rate   | Tier   |
 |-----|----------|--------------|------------|------------|-------------|--------|
-|   1 | Estes    | Support      | 70.33%     | 53.43%     | 0.50%       | S      |
-|   2 | Belerick | Tank         | 59.24%     | 54.63%     | 1.37%       | S      |
-|   3 | Saber    | Assassin     | 49.64%     | 50.75%     | 1.33%       | S      |
-|   4 | Sun      | Fighter      | 48.48%     | 55.51%     | 1.90%       | S+     |
-|   5 | Eudora   | Mage         | 48.47%     | 51.32%     | 1.81%       | S      |
-|   6 | Obsidia  | Marksman     | 48.13%     | 53.53%     | 1.51%       | S      |
-|   7 | Hirara   |              | 46.17%     | 50.48%     | 0.43%       | A      |
-|   8 | Gloo     | Tank         | 41.43%     | 54.91%     | 0.53%       | S      |
-|   9 | Hilda    | Fighter/Tank | 39.46%     | 53.99%     | 0.74%       | S      |
-|  10 | Nolan    | Assassin     | 29.59%     | 48.65%     | 1.44%       | A      |
+|   1 | Estes    | Support      | 70.10%     | 53.61%     | 0.50%       | S      |
+|   2 | Belerick | Tank         | 59.07%     | 54.57%     | 1.37%       | S      |
+|   3 | Saber    | Assassin     | 50.03%     | 50.96%     | 1.35%       | S      |
+|   4 | Sun      | Fighter      | 48.57%     | 55.78%     | 1.87%       | S+     |
+|   5 | Eudora   | Mage         | 48.38%     | 51.22%     | 1.81%       | S      |
+|   6 | Obsidia  | Marksman     | 48.10%     | 53.33%     | 1.50%       | S      |
+|   7 | Hirara   |              | 45.95%     | 49.81%     | 0.43%       | A      |
+|   8 | Gloo     | Tank         | 41.00%     | 54.78%     | 0.52%       | S      |
+|   9 | Hilda    | Fighter/Tank | 39.45%     | 53.65%     | 0.73%       | S      |
+|  10 | Nolan    | Assassin     | 29.75%     | 48.52%     | 1.44%       | B      |
 
 ## 3. Most Popular Heroes (Highest Pick Rates Across All Ranks, 7 Days)
 |   # | Hero    | Role              | Pick Rate   | Win Rate   | Ban Rate   | Tier   |
 |-----|---------|-------------------|-------------|------------|------------|--------|
-|   1 | Hanabi  | Marksman          | 2.43%       | 53.06%     | 4.14%      | B      |
-|   2 | Lesley  | Marksman/Assassin | 2.17%       | 48.24%     | 11.53%     | B      |
-|   3 | Miya    | Marksman          | 2.06%       | 49.55%     | 3.57%      | B      |
-|   4 | Tigreal | Tank              | 2.02%       | 45.70%     | 8.72%      | C      |
-|   5 | Obsidia | Marksman          | 1.89%       | 52.90%     | 57.87%     | S      |
-|   6 | Xavier  | Mage              | 1.87%       | 52.08%     | 2.38%      | B      |
-|   7 | Suyou   | Assassin/Fighter  | 1.86%       | 49.21%     | 4.04%      | B      |
-|   8 | Angela  | Support           | 1.76%       | 49.75%     | 13.63%     | B      |
-|   9 | Nolan   | Assassin          | 1.73%       | 50.12%     | 39.40%     | A      |
-|  10 | Eudora  | Mage              | 1.67%       | 50.64%     | 36.01%     | A      |
+|   1 | Hanabi  | Marksman          | 2.43%       | 53.09%     | 4.15%      | B      |
+|   2 | Lesley  | Marksman/Assassin | 2.17%       | 48.24%     | 11.63%     | B      |
+|   3 | Miya    | Marksman          | 2.06%       | 49.55%     | 3.58%      | B      |
+|   4 | Tigreal | Tank              | 2.02%       | 45.75%     | 8.77%      | C      |
+|   5 | Xavier  | Mage              | 1.89%       | 52.07%     | 2.47%      | B      |
+|   6 | Obsidia | Marksman          | 1.88%       | 52.92%     | 57.84%     | S      |
+|   7 | Suyou   | Assassin/Fighter  | 1.84%       | 49.23%     | 4.08%      | B      |
+|   8 | Angela  | Support           | 1.76%       | 49.80%     | 13.64%     | B      |
+|   9 | Nolan   | Assassin          | 1.72%       | 50.11%     | 39.58%     | A      |
+|  10 | Eudora  | Mage              | 1.67%       | 50.68%     | 35.85%     | A      |
 
 ---
 
