@@ -2,7 +2,7 @@
 
 > Official, daily-updated hero rankings, win rates, ban rates, pick rates, counter matchups, and synergies extracted directly from Moonton's Game Management System (GMS).
 
-**Last Refreshed:** 2026-12-17 08:15:53 UTC
+**Last Refreshed:** 2026-12-18 07:56:27 UTC
 - **Website:** https://lnsdeep.github.io/MLBB-Meta-Analyser/
 - **Data Source:** Official Moonton GMS API (`api.gms.moontontech.com`) & Youngjoy CDN
 - **Total Heroes Tracked:** 134 heroes
@@ -10,16 +10,16 @@
 - **Timeframes:** Past 1 day, 3 days, 7 days, 15 days, 30 days
 
 ## Current Meta Highlights (Mythical Glory+, 1-Day Sample)
-- **Masha** (Fighter/Tank | Exp Lane): Win Rate: 59.51%, Pick Rate: 0.59%, Ban Rate: 57.59%, Tier: S+
-- **Argus** (Fighter | Exp Lane): Win Rate: 57.17%, Pick Rate: 0.62%, Ban Rate: 1.00%, Tier: A
-- **Marcel** (Tank/Support | Exp Lane/Roam): Win Rate: 56.86%, Pick Rate: 0.32%, Ban Rate: 66.26%, Tier: S
-- **Diggie** (Support | Roam): Win Rate: 55.79%, Pick Rate: 0.27%, Ban Rate: 6.27%, Tier: B
-- **Khufra** (Tank | Roam): Win Rate: 55.53%, Pick Rate: 0.57%, Ban Rate: 5.24%, Tier: B
-- **Bruno** (Marksman | Gold Lane): Win Rate: 55.35%, Pick Rate: 1.27%, Ban Rate: 1.88%, Tier: B
-- **Floryn** (Support | Roam): Win Rate: 54.44%, Pick Rate: 1.27%, Ban Rate: 17.21%, Tier: A
-- **Lolita** (Support/Tank | Roam): Win Rate: 54.29%, Pick Rate: 0.09%, Ban Rate: 0.18%, Tier: B
-- **Minotaur** (Tank/Support | Roam): Win Rate: 54.25%, Pick Rate: 1.13%, Ban Rate: 10.11%, Tier: A
-- **Aulus** (Fighter | Jungle): Win Rate: 53.98%, Pick Rate: 0.51%, Ban Rate: 5.72%, Tier: B
+- **Marcel** (Tank/Support | Exp Lane/Roam): Win Rate: 0.00%, Pick Rate: 0.00%, Ban Rate: 0.00%, Tier: D
+- **Sora** (Fighter/Assassin | Exp Lane): Win Rate: 0.00%, Pick Rate: 0.00%, Ban Rate: 0.00%, Tier: D
+- **Obsidia** (Marksman | Gold Lane): Win Rate: 0.00%, Pick Rate: 0.00%, Ban Rate: 0.00%, Tier: D
+- **Zetian** (Mage | Mid Lane): Win Rate: 0.00%, Pick Rate: 0.00%, Ban Rate: 0.00%, Tier: D
+- **Kalea** (Support/Fighter | Roam): Win Rate: 0.00%, Pick Rate: 0.00%, Ban Rate: 0.00%, Tier: D
+- **Lukas** (Fighter | Exp Lane/Jungle): Win Rate: 0.00%, Pick Rate: 0.00%, Ban Rate: 0.00%, Tier: D
+- **Suyou** (Assassin/Fighter | Jungle): Win Rate: 0.00%, Pick Rate: 0.00%, Ban Rate: 0.00%, Tier: D
+- **Zhuxin** (Mage | Mid Lane): Win Rate: 0.00%, Pick Rate: 0.00%, Ban Rate: 0.00%, Tier: D
+- **Chip** (Support/Tank | Roam): Win Rate: 0.00%, Pick Rate: 0.00%, Ban Rate: 0.00%, Tier: D
+- **Cici** (Fighter | Exp Lane): Win Rate: 0.00%, Pick Rate: 0.00%, Ban Rate: 0.00%, Tier: D
 
 ## Available Gamer Tools
 1. **Tier List Hub**: Visual role and lane tier list (S+, S, A, B, C, D) filterable by EXP, Mid, Gold, Roam, Jungle.
