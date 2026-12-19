@@ -2,7 +2,7 @@
 
 > Official, daily-updated hero rankings, win rates, ban rates, pick rates, counter matchups, and synergies extracted directly from Moonton's Game Management System (GMS).
 
-**Last Refreshed:** 2026-12-18 07:56:27 UTC
+**Last Refreshed:** 2026-12-19 07:39:50 UTC
 - **Website:** https://lnsdeep.github.io/MLBB-Meta-Analyser/
 - **Data Source:** Official Moonton GMS API (`api.gms.moontontech.com`) & Youngjoy CDN
 - **Total Heroes Tracked:** 134 heroes
@@ -10,16 +10,16 @@
 - **Timeframes:** Past 1 day, 3 days, 7 days, 15 days, 30 days
 
 ## Current Meta Highlights (Mythical Glory+, 1-Day Sample)
-- **Marcel** (Tank/Support | Exp Lane/Roam): Win Rate: 0.00%, Pick Rate: 0.00%, Ban Rate: 0.00%, Tier: D
-- **Sora** (Fighter/Assassin | Exp Lane): Win Rate: 0.00%, Pick Rate: 0.00%, Ban Rate: 0.00%, Tier: D
-- **Obsidia** (Marksman | Gold Lane): Win Rate: 0.00%, Pick Rate: 0.00%, Ban Rate: 0.00%, Tier: D
-- **Zetian** (Mage | Mid Lane): Win Rate: 0.00%, Pick Rate: 0.00%, Ban Rate: 0.00%, Tier: D
-- **Kalea** (Support/Fighter | Roam): Win Rate: 0.00%, Pick Rate: 0.00%, Ban Rate: 0.00%, Tier: D
-- **Lukas** (Fighter | Exp Lane/Jungle): Win Rate: 0.00%, Pick Rate: 0.00%, Ban Rate: 0.00%, Tier: D
-- **Suyou** (Assassin/Fighter | Jungle): Win Rate: 0.00%, Pick Rate: 0.00%, Ban Rate: 0.00%, Tier: D
-- **Zhuxin** (Mage | Mid Lane): Win Rate: 0.00%, Pick Rate: 0.00%, Ban Rate: 0.00%, Tier: D
-- **Chip** (Support/Tank | Roam): Win Rate: 0.00%, Pick Rate: 0.00%, Ban Rate: 0.00%, Tier: D
-- **Cici** (Fighter | Exp Lane): Win Rate: 0.00%, Pick Rate: 0.00%, Ban Rate: 0.00%, Tier: D
+- **Fredrinn** (Fighter/Tank | Jungle): Win Rate: 100.00%, Pick Rate: 3.70%, Ban Rate: 2.17%, Tier: S+
+- **Floryn** (Support | Roam): Win Rate: 100.00%, Pick Rate: 1.23%, Ban Rate: 15.22%, Tier: S+
+- **Brody** (Marksman | Gold Lane): Win Rate: 100.00%, Pick Rate: 0.12%, Ban Rate: 0.00%, Tier: S+
+- **Benedetta** (Assassin/Fighter | Exp Lane): Win Rate: 100.00%, Pick Rate: 0.12%, Ban Rate: 0.00%, Tier: S+
+- **Guinevere** (Fighter | Exp Lane): Win Rate: 100.00%, Pick Rate: 0.12%, Ban Rate: 0.00%, Tier: S+
+- **Selena** (Assassin/Mage | ): Win Rate: 100.00%, Pick Rate: 0.37%, Ban Rate: 0.00%, Tier: S+
+- **Ruby** (Fighter | Exp Lane): Win Rate: 100.00%, Pick Rate: 0.12%, Ban Rate: 0.00%, Tier: S+
+- **Natalia** (Assassin | Jungle/Roam): Win Rate: 100.00%, Pick Rate: 0.12%, Ban Rate: 0.00%, Tier: S+
+- **Nana** (Mage | Mid Lane): Win Rate: 100.00%, Pick Rate: 0.12%, Ban Rate: 0.00%, Tier: S+
+- **Miya** (Marksman | Gold Lane): Win Rate: 100.00%, Pick Rate: 0.12%, Ban Rate: 0.00%, Tier: S+
 
 ## Available Gamer Tools
 1. **Tier List Hub**: Visual role and lane tier list (S+, S, A, B, C, D) filterable by EXP, Mid, Gold, Roam, Jungle.
