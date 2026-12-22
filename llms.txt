@@ -2,7 +2,7 @@
 
 > Official, daily-updated hero rankings, win rates, ban rates, pick rates, counter matchups, and synergies extracted directly from Moonton's Game Management System (GMS).
 
-**Last Refreshed:** 2026-12-21 08:40:07 UTC
+**Last Refreshed:** 2026-12-22 08:40:56 UTC
 - **Website:** https://lnsdeep.github.io/MLBB-Meta-Analyser/
 - **Data Source:** Official Moonton GMS API (`api.gms.moontontech.com`) & Youngjoy CDN
 - **Total Heroes Tracked:** 134 heroes
@@ -10,16 +10,16 @@
 - **Timeframes:** Past 1 day, 3 days, 7 days, 15 days, 30 days
 
 ## Current Meta Highlights (Mythical Glory+, 1-Day Sample)
-- **Natalia** (Assassin | Jungle/Roam): Win Rate: 69.90%, Pick Rate: 0.18%, Ban Rate: 0.97%, Tier: S+
-- **Nana** (Mage | Mid Lane): Win Rate: 69.13%, Pick Rate: 0.13%, Ban Rate: 0.27%, Tier: S
-- **Chip** (Support/Tank | Roam): Win Rate: 67.98%, Pick Rate: 0.59%, Ban Rate: 12.89%, Tier: S+
-- **Lolita** (Support/Tank | Roam): Win Rate: 67.44%, Pick Rate: 0.04%, Ban Rate: 0.24%, Tier: S
-- **Odette** (Mage | Mid Lane): Win Rate: 66.45%, Pick Rate: 0.70%, Ban Rate: 0.70%, Tier: S
-- **Franco** (Tank | Roam): Win Rate: 65.19%, Pick Rate: 0.12%, Ban Rate: 0.46%, Tier: S
-- **Argus** (Fighter | Exp Lane): Win Rate: 65.01%, Pick Rate: 0.62%, Ban Rate: 16.12%, Tier: S
-- **Uranus** (Tank | Exp Lane): Win Rate: 64.84%, Pick Rate: 1.55%, Ban Rate: 3.53%, Tier: S
-- **Melissa** (Marksman | Gold Lane): Win Rate: 64.48%, Pick Rate: 1.44%, Ban Rate: 1.46%, Tier: S
-- **Johnson** (Tank/Support | Roam): Win Rate: 64.24%, Pick Rate: 0.52%, Ban Rate: 17.34%, Tier: S
+- **Lolita** (Support/Tank | Roam): Win Rate: 67.11%, Pick Rate: 0.06%, Ban Rate: 0.21%, Tier: S
+- **Nana** (Mage | Mid Lane): Win Rate: 66.18%, Pick Rate: 0.07%, Ban Rate: 0.19%, Tier: S
+- **Chip** (Support/Tank | Roam): Win Rate: 63.85%, Pick Rate: 0.39%, Ban Rate: 10.48%, Tier: S
+- **Gatotkaca** (Tank/Fighter | Roam/Exp Lane): Win Rate: 61.81%, Pick Rate: 0.13%, Ban Rate: 0.10%, Tier: A
+- **Fanny** (Assassin | Jungle): Win Rate: 61.04%, Pick Rate: 1.47%, Ban Rate: 19.10%, Tier: S
+- **Johnson** (Tank/Support | Roam): Win Rate: 60.72%, Pick Rate: 0.48%, Ban Rate: 10.77%, Tier: S
+- **Uranus** (Tank | Exp Lane): Win Rate: 58.60%, Pick Rate: 1.04%, Ban Rate: 2.04%, Tier: A
+- **Kalea** (Support/Fighter | Roam): Win Rate: 58.27%, Pick Rate: 1.57%, Ban Rate: 54.59%, Tier: S+
+- **Freya** (Fighter | Exp Lane/Jungle): Win Rate: 58.16%, Pick Rate: 1.80%, Ban Rate: 65.76%, Tier: S+
+- **Balmond** (Fighter | ): Win Rate: 57.95%, Pick Rate: 0.05%, Ban Rate: 0.11%, Tier: A
 
 ## Available Gamer Tools
 1. **Tier List Hub**: Visual role and lane tier list (S+, S, A, B, C, D) filterable by EXP, Mid, Gold, Roam, Jungle.
